@@ -30,3 +30,13 @@ public class LastNonRepeatingCharacter {
 	}
 
 }
+
+**Refer **
+
+Last Non-Repeating character: 
+https://github.com/pradeeppadmarajaiah/algorithm/blob/master/src/com/bit_i_know/algo/LastNonRepeatingCharacter.java
+
+First Non-Repeating character: 
+https://github.com/pradeeppadmarajaiah/algorithm/blob/master/src/com/bit_i_know/algo/FirstNonRepeatingCharacter.java
+
+
